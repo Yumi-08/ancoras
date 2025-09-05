@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+ 
+    font-size: 1.5rem;
+    background-color: #030f2a;
+    color:#ffffff;
+    padding: 20px;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+ul{
+    display: flex; 
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+       justify-content: center;
+}
+img{
+    width: 190px;
+    justify-content: space-between;
+}
